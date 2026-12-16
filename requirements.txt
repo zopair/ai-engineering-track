@@ -1,0 +1,8 @@
+# The library and the CLI need nothing outside the standard library.
+# These three are only for the HTTP service (step 2) and the test client.
+fastapi>=0.110
+uvicorn[standard]>=0.27
+httpx>=0.27
+
+# Tests
+pytest>=8.0
